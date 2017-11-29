@@ -1,3 +1,18 @@
 Welcome to the PlanningTool wiki!
 
-PlanningTool can be used to add, edit and delete courses.
+This application is created to provide course planning and course tracking for students. PlanningTool allows the user to add, edit and delete courses with buttons.
+
+With this tool user can give the following information:
+1. Course name
+2. Course Id
+3. Semester (Spring, Autumn)
+4. Status (Scheduled, Ongoing, Completed, Failed)
+5. Year
+
+User can add a course by pressing "Add Course" -button.
+User can edit given information by selecting a row and pressing "Edit Course" -button.
+User can delete a row by selecting it and pressing "Delete Course" -button, user gets confirmation window for this.
+
+
+
+
