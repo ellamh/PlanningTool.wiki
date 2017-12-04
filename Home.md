@@ -13,5 +13,5 @@ User can add a course by pressing "Add Course" -button.
 User can edit given information by selecting a row and pressing "Edit Course" -button.
 User can delete a row by selecting it and pressing "Delete Course" -button, user gets confirmation window for this.
 
-![Courses table](PlanningTool/project pictures/1 Courses table.png)
+![Courses table](https://github.com/ellamh/PlanningTool/blob/master/project%20pictures/1%20Courses%20table.png)
 
