@@ -18,3 +18,5 @@ User can delete a row by selecting it and pressing "Delete Course" -button, user
 ![Choose edit](https://github.com/ellamh/PlanningTool/blob/master/project%20pictures/2%20Choose%20edit.png)
 
 ![Make Changes](https://github.com/ellamh/PlanningTool/blob/master/project%20pictures/3%20Make%20changes.png)
+
+![Changes made](https://github.com/ellamh/PlanningTool/blob/master/project%20pictures/4%20Changes%20made.png)
